@@ -10,7 +10,7 @@ from io import BytesIO
 import os
 
 # Configuration
-API_URL = os.environ.get("API_URL", "http://localhost:8000")
+API_URL = os.environ.get("API_URL", "https://model-pred-backend-3.onrender.com/")
 
 st.set_page_config(
     page_title="MFPS Dashboard",
